@@ -21,3 +21,6 @@ to replace checkout button with your own
           document.getElementsByClassName('stripe-button-el')[0].style.display = 'none';
         </script>
         <button type="submit" class="btn btn-outline-dark text-white btn-lg">Purchase For $25</button>`</pre>
+## Portfolio preview
+
+Open `portfolio-preview/index.html` for a read-only version of the landing page. This preview does not load Stripe or take payments.
